@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { @apply bg-zinc-950 text-zinc-100 antialiased; }
+  ::-webkit-scrollbar { width: 4px; height: 4px; }
+  ::-webkit-scrollbar-track { @apply bg-transparent; }
+  ::-webkit-scrollbar-thumb { @apply bg-zinc-700 rounded-full; }
+  ::-webkit-scrollbar-thumb:hover { @apply bg-zinc-600; }
+
+  /* Range input styling */
+  input[type="range"] {
+    -webkit-appearance: none;
+    height: 6px;
+    border-radius: 3px;
+    outline: none;
+    cursor: pointer;
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #ef4444;
+    cursor: pointer;
+    border: 2px solid #09090b;
+    box-shadow: 0 0 0 2px rgba(239,68,68,0.3);
+  }
+  input[type="range"]::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #ef4444;
+    cursor: pointer;
+    border: 2px solid #09090b;
+  }
+
+  /* Color input */
+  input[type="color"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  input[type="color"]::-webkit-color-swatch-wrapper { padding: 0; }
+  input[type="color"]::-webkit-color-swatch { border: none; border-radius: 6px; }
+}
+
+/* Bluescreens font from local files */
+@font-face {
+  font-family: 'Bluescreens';
+  font-weight: 100;
+  font-style: normal;
+  src: local('{TypeType} Bluescreens Thin Typeface');
+}
+@font-face {
+  font-family: 'Bluescreens';
+  font-weight: 100;
+  font-style: italic;
+  src: local('{TypeType} Bluescreens Thin Italic Typeface');
+}
+@font-face {
+  font-family: 'Bluescreens';
+  font-weight: 300;
+  font-style: normal;
+  src: local('{TypeType} Bluescreens Light Typeface');
+}
+@font-face {
+  font-family: 'Bluescreens';
+  font-weight: 400;
+  font-style: normal;
+  src: local('{TypeType} Bluescreens Regular Typeface');
+}
+@font-face {
+  font-family: 'Bluescreens';
+  font-weight: 700;
+  font-style: normal;
+  src: local('{TypeType} Bluescreens Bold Typeface');
+}
+@font-face {
+  font-family: 'Bluescreens';
+  font-weight: 700;
+  font-style: italic;
+  src: local('{TypeType} Bluescreens Bold Italic Typeface');
+}
+@font-face {
+  font-family: 'Bluescreens';
+  font-weight: 900;
+  font-style: normal;
+  src: local('{TypeType} Bluescreens Black Typeface');
+}
+@font-face {
+  font-family: 'Bluescreens';
+  font-weight: 900;
+  font-style: italic;
+  src: local('{TypeType} Bluescreens Black Italic Typeface');
+}
